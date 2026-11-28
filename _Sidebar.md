@@ -5,6 +5,7 @@
 - [GitLab 登录配置](https://github.com/EternalSunLhx/Univer-Community-Publish/wiki/GitLab登录配置)
 - [企业微信分享配置](https://github.com/EternalSunLhx/Univer-Community-Publish/wiki/企业微信分享配置)
 - [企业微信分享排障](https://github.com/EternalSunLhx/Univer-Community-Publish/wiki/企业微信分享排障)
+- [回收站管理](https://github.com/EternalSunLhx/Univer-Community-Publish/wiki/回收站管理)
 - [升级与备份](https://github.com/EternalSunLhx/Univer-Community-Publish/wiki/升级与备份)
 
 ### 项目
