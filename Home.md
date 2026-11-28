@@ -9,6 +9,7 @@
 | [群晖部署](https://github.com/EternalSunLhx/Univer-Community-Publish/wiki/群晖部署) | 目录与 UID/GID、离线镜像下载/校验/导入、完整 Compose、启动验收、端口与排错 |
 | [GitLab 登录配置](https://github.com/EternalSunLhx/Univer-Community-Publish/wiki/GitLab登录配置) | OAuth Application、HTTPS 回调、已有账号绑定、只保留 GitLab 登录 |
 | [企业微信分享配置](https://github.com/EternalSunLhx/Univer-Community-Publish/wiki/企业微信分享配置) | 自建应用、可信域名和出口 IP、Compose 开关、企微内选择会话分享、真实联调 |
+| [企业微信分享排障](https://github.com/EternalSunLhx/Univer-Community-Publish/wiki/企业微信分享排障) | token/ticket、凭据所属应用、原生鉴权诊断、端口对照、临时页面清理 |
 | [升级与备份](https://github.com/EternalSunLhx/Univer-Community-Publish/wiki/升级与备份) | 停机备份完整 data、保存配置与 Release 身份、升级验收、匹配版本回退 |
 
 首次部署按“群晖部署 → 登录验证 → 可选集成”进行；已有安装升级前先阅读“升级与备份”。所有文档中的地址、日期标签和凭据均为占位或格式示例，需要按实际环境填写。
