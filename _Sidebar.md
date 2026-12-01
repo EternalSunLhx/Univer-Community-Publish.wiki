@@ -3,6 +3,8 @@
 - [Wiki 首页](https://github.com/EternalSunLhx/Univer-Community-Publish/wiki/)
 - [群晖部署](https://github.com/EternalSunLhx/Univer-Community-Publish/wiki/群晖部署)
 - [GitLab 登录配置](https://github.com/EternalSunLhx/Univer-Community-Publish/wiki/GitLab登录配置)
+- [企业微信登录配置](https://github.com/EternalSunLhx/Univer-Community-Publish/wiki/企业微信登录配置)
+- [文档分享与权限](https://github.com/EternalSunLhx/Univer-Community-Publish/wiki/文档分享与权限)
 - [企业微信分享配置](https://github.com/EternalSunLhx/Univer-Community-Publish/wiki/企业微信分享配置)
 - [企业微信分享排障](https://github.com/EternalSunLhx/Univer-Community-Publish/wiki/企业微信分享排障)
 - [回收站管理](https://github.com/EternalSunLhx/Univer-Community-Publish/wiki/回收站管理)
